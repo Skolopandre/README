@@ -4,6 +4,8 @@ I'm a software development enthusiast with a background in technical project man
 Currently pursuing a Bachelor's degree in Computer Science at the University of Namur, I enjoy understanding how things work under the hood and building software from the ground up.
 I particularly enjoy exploring technical challenges, experimenting with algorithms and designing modular, maintainable software.
 
+_I prefer understanding how things work over simply knowing how to use them._
+
 ## Areas of Interest
 
 Systems Programming: C, memory management, performance optimization.
