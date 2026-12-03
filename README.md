@@ -21,7 +21,7 @@ Exploring neural network architectures, learning algorithms, optimization techni
 Technologies: C11, CMake, AVX2.
 
 
-**3D Rasterizer** -[repo here but far from finished](https://github.com/Skolopandre/Graphical-adventures)
+**3D Rasterizer** [repo here but far from finished](https://github.com/Skolopandre/Graphical-adventures)
 A personal project focused on software rendering and 3D graphics.
 Exploring geometry, mesh representation, transformations, camera systems and rasterization.
 
