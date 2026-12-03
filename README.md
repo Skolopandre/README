@@ -19,6 +19,7 @@ Applied Computing: numerical methods, dynamical systems and simulation.
 A modular neural network framework developed from scratch in C11.
 Exploring neural network architectures, learning algorithms, optimization techniques and numerical performance.
 Technologies: C11, CMake, AVX2.
+_Niche implementation of reservoir networks for my future thesis_
 
 
 **3D Rasterizer** [repo here but far from finished](https://github.com/Skolopandre/Graphical-adventures)
