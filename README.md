@@ -28,8 +28,11 @@ Exploring geometry, mesh representation, transformations, camera systems and ras
 ## Technologies & Tools
 
 C / C11
+
 Java
+
 VBA (fundamentals)
+
 QGIS
 
 
